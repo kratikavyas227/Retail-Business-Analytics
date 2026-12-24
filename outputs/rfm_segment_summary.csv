@@ -1,0 +1,7 @@
+Segment,Customers,AverageRecency,AverageFrequency,TotalRevenue,AverageSpending,RevenuePercentage
+At Risk,661,150.64,3.41,823912.44,1246.46,9.27
+Champions,942,12.5,11.2,5737952.12,6091.24,64.56
+Lost / Inactive,1074,216.68,1.1,523803.28,487.71,5.89
+Loyal Customers,508,37.21,5.12,927623.75,1826.03,10.44
+Potential Loyalists,843,38.97,1.85,731677.86,867.95,8.23
+Recent Customers,310,18.1,1.25,142239.44,458.84,1.6
